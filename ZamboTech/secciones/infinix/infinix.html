@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infinix | ZamboTech</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7f6;
+}
+
+/* HEADER */
+
+header{
+    background:linear-gradient(135deg,#00A859,#00C46A);
+    color:white;
+    text-align:center;
+    padding:30px 15px;
+    box-shadow:0 3px 15px rgba(0,0,0,.2);
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.1rem;
+}
+
+/* TITULO */
+
+.section-title{
+    text-align:center;
+    margin:30px 0;
+    color:#00A859;
+    font-size:2rem;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.marca{
+    color:#00A859;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.card h3{
+    color:#00A859;
+    margin-bottom:15px;
+}
+
+.spec{
+    margin:6px 0;
+    color:#555;
+}
+
+.precio{
+    margin-top:15px;
+    font-size:1.4rem;
+    font-weight:bold;
+    color:#00A859;
+}
+
+/* BOTONES */
+
+.buttons{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-top:15px;
+}
+
+.btn{
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.cart{
+    background:#00A859;
+}
+
+.details{
+    background:#2d3436;
+}
+
+.buy{
+    background:#ff7b00;
+}
+
+/* FOOTER */
+
+footer{
+    background:#00A859;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2.2rem;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+.card img{
+    height:220px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>💚 INFINIX</h1>
+    <p>Catálogo Infinix | ZamboTech</p>
+</header>
+
+<h2 class="section-title">Celulares Disponibles</h2>
+
+<section class="cards">
+
+<!-- INFINIX NOTE EDGE -->
+
+<div class="card">
+<img src="img/infinix-note-edge.jpg" alt="Infinix Note Edge">
+
+<div class="card-content">
+
+<p class="marca">INFINIX</p>
+
+<h3>Infinix Note Edge</h3>
+
+<p class="spec">💾 ROM: 256GB</p>
+<p class="spec">🧠 RAM: 8GB + 8GB Virtual</p>
+<p class="spec">⚙️ Procesador: __________</p>
+<p class="spec">📷 Cámara Principal: 108MP</p>
+<p class="spec">🤳 Cámara Frontal: __________</p>
+<p class="spec">🔋 Batería: 5000mAh</p>
+<p class="spec">⚡ Carga rápida: 45W</p>
+<p class="spec">📱 Android + XOS</p>
+
+<p class="precio">🏷️ $1.000.000</p>
+
+<div class="buttons">
+<button class="btn cart">🛒 Agregar al carrito</button>
+<button class="btn details">📋 Más detalles</button>
+<button class="btn buy">⚡ Comprar</button>
+</div>
+
+</div>
+</div>
+
+<!-- INFINIX NOTE 60 5G -->
+
+<div class="card">
+<img src="img/infinix-note-60-5g.jpg" alt="Infinix Note 60 5G">
+
+<div class="card-content">
+
+<p class="marca">INFINIX</p>
+
+<h3>Infinix Note 60 5G</h3>
+
+<p class="spec">💾 ROM: 256GB</p>
+<p class="spec">🧠 RAM: 8GB + 8GB Virtual</p>
+<p class="spec">⚙️ Procesador: __________</p>
+<p class="spec">📷 Cámara Principal: 108MP</p>
+<p class="spec">🤳 Cámara Frontal: __________</p>
+<p class="spec">🔋 Batería: 5000mAh</p>
+<p class="spec">⚡ Carga rápida: 45W</p>
+<p class="spec">📶 Red: 5G</p>
+
+<p class="precio">🏷️ $1.150.000</p>
+
+<div class="buttons">
+<button class="btn cart">🛒 Agregar al carrito</button>
+<button class="btn details">📋 Más detalles</button>
+<button class="btn buy">⚡ Comprar</button>
+</div>
+
+</div>
+</div>
+
+<!-- INFINIX NOTE 60 PRO -->
+
+<div class="card">
+<img src="img/infinix-note-60-pro.jpg" alt="Infinix Note 60 Pro">
+
+<div class="card-content">
+
+<p class="marca">INFINIX</p>
+
+<h3>Infinix Note 60 Pro</h3>
+
+<p class="spec">💾 ROM: 256GB</p>
+<p class="spec">🧠 RAM: 8GB + 8GB Virtual</p>
+<p class="spec">⚙️ Procesador: __________</p>
+<p class="spec">📷 Cámara Principal: 108MP</p>
+<p class="spec">🤳 Cámara Frontal: __________</p>
+<p class="spec">🔋 Batería: 5000mAh</p>
+<p class="spec">⚡ Carga rápida: 70W</p>
+<p class="spec">📶 Red: 5G</p>
+
+<p class="precio">🏷️ $1.380.000</p>
+
+<div class="buttons">
+<button class="btn cart">🛒 Agregar al carrito</button>
+<button class="btn details">📋 Más detalles</button>
+<button class="btn buy">⚡ Comprar</button>
+</div>
+
+</div>
+</div>
+
+<!-- INFINIX HOT 70 -->
+
+<div class="card">
+<img src="img/infinix-hot-70.jpg" alt="Infinix Hot 70">
+
+<div class="card-content">
+
+<p class="marca">INFINIX</p>
+
+<h3>Infinix Hot 70</h3>
+
+<p class="spec">💾 ROM: 256GB</p>
+<p class="spec">🧠 RAM: 8GB</p>
+<p class="spec">⚙️ Procesador: __________</p>
+<p class="spec">📷 Cámara Principal: 50MP</p>
+<p class="spec">🤳 Cámara Frontal: __________</p>
+<p class="spec">🔋 Batería: 5000mAh</p>
+<p class="spec">⚡ Carga rápida: 33W</p>
+
+<p class="precio">🏷️ $580.000</p>
+
+<div class="buttons">
+<button class="btn cart">🛒 Agregar al carrito</button>
+<button class="btn details">📋 Más detalles</button>
+<button class="btn buy">⚡ Comprar</button>
+</div>
+
+</div>
+</div>
+
+</section>
+
+<footer>
+    © 2026 ZamboTech | Catálogo Infinix
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ZamboTech | Tecnología Móvil</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f1f5f9;
+color:#0f172a;
+}
+
+/* BARRA SUPERIOR */
+
+.topbar{
+background:#2563eb;
+color:white;
+text-align:center;
+padding:8px;
+font-size:.9rem;
+font-weight:bold;
+}
+
+/* HEADER */
+
+header{
+background:
+linear-gradient(
+135deg,
+#020617,
+#0f172a,
+#1e293b
+);
+
+text-align:center;
+padding:45px 20px;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+header h1{
+font-size:4.5rem;
+font-weight:900;
+color:#38bdf8;
+letter-spacing:4px;
+
+text-shadow:
+0 0 10px rgba(56,189,248,.5),
+0 0 25px rgba(56,189,248,.4);
+
+animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+
+from{
+text-shadow:
+0 0 10px rgba(56,189,248,.4);
+}
+
+to{
+text-shadow:
+0 0 25px rgba(56,189,248,.8),
+0 0 40px rgba(56,189,248,.4);
+}
+
+}
+
+header p{
+margin-top:10px;
+color:#cbd5e1;
+font-size:1.1rem;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:white;
+padding:12px;
+overflow-x:auto;
+white-space:nowrap;
+
+position:sticky;
+top:0;
+
+z-index:999;
+
+box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+.navbar::-webkit-scrollbar{
+display:none;
+}
+
+.navbar a{
+display:inline-block;
+text-decoration:none;
+
+background:#e2e8f0;
+color:#0f172a;
+
+padding:12px 20px;
+margin-right:8px;
+
+border-radius:30px;
+
+font-weight:bold;
+
+transition:.3s;
+}
+
+.navbar a:hover{
+background:#2563eb;
+color:white;
+transform:translateY(-2px);
+}
+
+/* HERO */
+
+.hero{
+
+background:
+linear-gradient(
+135deg,
+rgba(37,99,235,.95),
+rgba(56,189,248,.95)
+);
+
+position:relative;
+overflow:hidden;
+
+color:white;
+text-align:center;
+
+padding:90px 20px;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+
+width:300px;
+height:300px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:50%;
+
+top:-120px;
+right:-100px;
+}
+
+.hero::after{
+content:"";
+
+position:absolute;
+
+width:250px;
+height:250px;
+
+background:rgba(255,255,255,.05);
+
+border-radius:50%;
+
+bottom:-120px;
+left:-100px;
+}
+
+.hero h2{
+font-size:3rem;
+margin-bottom:15px;
+position:relative;
+z-index:2;
+}
+
+.hero p{
+font-size:1.2rem;
+position:relative;
+z-index:2;
+}
+
+.search-box{
+margin-top:25px;
+position:relative;
+z-index:2;
+}
+
+.search-box input{
+
+width:100%;
+max-width:450px;
+
+padding:15px;
+
+border:none;
+border-radius:40px;
+
+font-size:1rem;
+outline:none;
+}
+
+.search-box button{
+
+padding:15px 25px;
+
+border:none;
+border-radius:40px;
+
+background:#0f172a;
+color:white;
+
+font-weight:bold;
+
+cursor:pointer;
+
+margin-left:10px;
+}
+
+.search-box button:hover{
+background:#020617;
+}
+
+/* BENEFICIOS */
+
+.benefits{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(180px,1fr));
+
+gap:15px;
+
+padding:25px;
+}
+
+.benefit{
+
+background:white;
+
+padding:20px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,.05);
+}
+
+.benefit h3{
+margin:10px 0;
+}
+
+.benefit p{
+color:#64748b;
+}
+
+/* TITULOS */
+
+.section-title{
+
+text-align:center;
+
+font-size:2.3rem;
+
+margin:20px 0;
+
+color:#0f172a;
+}
+
+.section-title{
+text-align:center;
+
+font-size:2.3rem;
+
+margin:20px 0;
+
+color:#0f172a;
+}
+
+/* PRODUCTOS */
+
+.cards{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(300px,1fr));
+
+gap:25px;
+
+padding:25px;
+}
+
+.card{
+
+background:white;
+
+border-radius:25px;
+
+overflow:hidden;
+
+border:1px solid #e2e8f0;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,.08);
+
+transition:.35s;
+}
+
+.card:hover{
+
+transform:
+translateY(-8px);
+
+box-shadow:
+0 20px 40px rgba(37,99,235,.15);
+}
+
+.card img{
+
+width:100%;
+height:260px;
+
+object-fit:cover;
+
+transition:.5s;
+}
+
+.card:hover img{
+transform:scale(1.08);
+}
+
+.card-content{
+padding:18px;
+}
+
+.badge{
+
+display:inline-block;
+
+background:#ef4444;
+
+color:white;
+
+font-size:.8rem;
+
+font-weight:bold;
+
+padding:6px 12px;
+
+border-radius:20px;
+
+margin-bottom:10px;
+}
+
+.card h3{
+
+font-size:1.3rem;
+
+margin-bottom:10px;
+
+color:#0f172a;
+}
+
+.spec{
+
+margin:7px 0;
+
+color:#64748b;
+
+font-size:.95rem;
+}
+
+.price{
+
+margin-top:15px;
+
+font-size:1.9rem;
+
+font-weight:900;
+
+color:#2563eb;
+
+background:#eff6ff;
+
+padding:12px;
+
+border-radius:12px;
+
+text-align:center;
+}
+
+.old-price{
+
+text-decoration:line-through;
+
+color:#94a3b8;
+
+text-align:center;
+
+margin-top:10px;
+}
+
+.buttons{
+
+display:flex;
+
+flex-direction:column;
+
+gap:10px;
+
+margin-top:15px;
+}
+
+.btn-cart{
+
+background:#2563eb;
+}
+
+.btn-details{
+
+background:#475569;
+}
+
+.btn-buy{
+
+background:
+linear-gradient(
+135deg,
+#22c55e,
+#16a34a
+);
+}
+
+.btn-cart,
+.btn-details,
+.btn-buy{
+
+border:none;
+
+padding:14px;
+
+border-radius:12px;
+
+color:white;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+}
+
+.btn-cart:hover,
+.btn-details:hover,
+.btn-buy:hover{
+
+transform:scale(1.03);
+}
+
+/* FOOTER */
+
+footer{
+
+background:#0f172a;
+
+color:white;
+
+text-align:center;
+
+padding:25px;
+
+margin-top:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header h1{
+font-size:3rem;
+}
+
+.hero{
+padding:70px 15px;
+}
+
+.hero h2{
+font-size:2rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.card img{
+height:220px;
+}
+
+.search-box button{
+
+margin-top:10px;
+
+margin-left:0;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="topbar">
+🚚 Envíos a nivel local (los envios a otros lugares fuera de santa barbara tienen costo extra) | 🔒 Compra Segura | 📱 ZamboTech
+</div>
+
+<header>
+
+<h1>📱 ZamboTech</h1>
+
+<p>Tu mundo móvil comienza aquí</p>
+
+<p>Los mejores celulares al mejor precio</p>
+
+</header>
+
+<nav class="navbar">
+
+<a href="index.html">🏠 Inicio</a>
+
+<a href="ZamboTech/secciones/apple/apple.html">🍎 Apple</a>
+
+<a href="ZamboTech/secciones/samsung/samsung.html">📱 Samsung</a>
+
+<a href="ZamboTech/secciones/xiaomi/xiaomi.html">⚡ Xiaomi</a>
+
+<a href="ZamboTech/secciones/infinix/infinix.html">🔥 Infinix</a>
+
+<a href="ZamboTech/secciones/realme/realme.html">⭐ Realme</a>
+
+<a href="ZamboTech/secciones/tecno/tecno.html">🚀 Tecno</a>
+
+<a href="#">📦 Otros</a>
+
+</nav>
+
+
+<section class="benefits">
+
+<div class="benefit">
+🚚
+<h3>Envíos</h3>
+<p>A nivel local (los envios fuera de santa barbara tienen costo extra)</p>
+</div>
+
+<div class="benefit">
+🔒
+<h3>Compra Segura</h3>
+<p>Protección al comprador</p>
+</div>
+
+<div class="benefit">
+✅
+<h3>Garantía</h3>
+<p>Equipos verificados</p>
+</div>
+
+</section>
+
+<h2 class="section-title">
+
+🔥 Lo Más Vendido
+
+</h2>
+
+<section class="cards">
+
+<!-- PRODUCTO 1 -->
+
+<div class="card">
+
+<img src="img/a07.jpg">
+
+<div class="card-content">
+
+<span class="badge">
+MÁS VENDIDO
+</span>
+
+<h3>Samsung Galaxy A07</h3>
+
+<p class="spec">⚙️ Helio G99</p>
+<p class="spec">📷 50 MP</p>
+<p class="spec">🔋 5000 mAh</p>
+<p class="spec">💧 IP54</p>
+
+<div class="old-price">
+Antes $499.000
+</div>
+
+<div class="price">
+$425.000
+</div>
+
+<div class="buttons">
+
+<button class="btn-cart">
+🛒 Agregar al carrito
+</button>
+
+<button class="btn-details">
+📋 Más detalles
+</button>
+
+<button class="btn-buy">
+⚡ Comprar ahora
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PRODUCTO 2 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800">
+
+<div class="card-content">
+
+<span class="badge">
+OFERTA
+</span>
+
+<h3>Redmi Note 15 Pro+</h3>
+
+<p class="spec">⚙️ Snapdragon</p>
+<p class="spec">📷 200 MP</p>
+<p class="spec">🔋 6200 mAh</p>
+<p class="spec">💧 IP68</p>
+
+<div class="old-price">
+Antes $2.099.000
+</div>
+
+<div class="price">
+$1.899.000
+</div>
+
+<div class="buttons">
+
+<button class="btn-cart">
+🛒 Agregar al carrito
+</button>
+
+<button class="btn-details">
+📋 Más detalles
+</button>
+
+<button class="btn-buy">
+⚡ Comprar ahora
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PRODUCTO 3 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800">
+
+<div class="card-content">
+
+<span class="badge">
+PREMIUM
+</span>
+
+<h3>iPhone 17 Pro</h3>
+
+<p class="spec">⚙️ Apple A19 Pro</p>
+<p class="spec">📷 Triple Cámara</p>
+<p class="spec">🔋 Alta duración</p>
+<p class="spec">💧 IP68</p>
+
+<div class="old-price">
+Antes $5.799.000
+</div>
+
+<div class="price">
+$5.499.000
+</div>
+
+<div class="buttons">
+
+<button class="btn-cart">
+🛒 Agregar al carrito
+</button>
+
+<button class="btn-details">
+📋 Más detalles
+</button>
+
+<button class="btn-buy">
+⚡ Comprar ahora
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PRODUCTO 4 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800">
+
+<div class="card-content">
+
+<span class="badge">
+NUEVO
+</span>
+
+<h3>Samsung Galaxy S26 Ultra</h3>
+
+<p class="spec">⚙️ Snapdragon Elite</p>
+<p class="spec">📷 200 MP</p>
+<p class="spec">🔋 5500 mAh</p>
+<p class="spec">💧 IP68</p>
+
+<div class="old-price">
+Antes $6.299.000
+</div>
+
+<div class="price">
+$5.999.000
+</div>
+
+<div class="buttons">
+
+<button class="btn-cart">
+🛒 Agregar al carrito
+</button>
+
+<button class="btn-details">
+📋 Más detalles
+</button>
+
+<button class="btn-buy">
+⚡ Comprar ahora
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PRODUCTO 5 -->
+
+<div class="card">
+
+<img src="img/iphone16.jpg">
+
+<div class="card-content">
+
+<span class="badge">
+TOP APPLE
+</span>
+
+<h3>iPhone 16 Pro Max</h3>
+
+<p class="spec">⚙️ Apple A18 Pro</p>
+<p class="spec">📷 Triple Cámara Pro</p>
+<p class="spec">🔋 Todo el día</p>
+<p class="spec">📱 Titanio</p>
+
+<div class="old-price">
+Antes $3.500.000
+</div>
+
+<div class="price">
+$3.300.000
+</div>
+
+<div class="buttons">
+
+<button class="btn-cart">
+🛒 Agregar al carrito
+</button>
+
+<button class="btn-details">
+📋 Más detalles
+</button>
+
+<button class="btn-buy">
+⚡ Comprar ahora
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PRODUCTO 6 -->
+
+<div class="card">
+
+<img src="img/a56.jpg">
+
+<div class="card-content">
+
+<span class="badge">
+RECOMENDADO
+</span>
+
+<h3>Samsung Galaxy A56 5G</h3>
+
+<p class="spec">⚙️ Exynos</p>
+<p class="spec">📷 Triple Cámara</p>
+<p class="spec">🔋 5000 mAh</p>
+<p class="spec">⚡ Carga rápida</p>
+
+<div class="old-price">
+Antes $1.850.000
+</div>
+
+<div class="price">
+$1.699.000
+</div>
+
+<div class="buttons">
+
+<button class="btn-cart">
+🛒 Agregar al carrito
+</button>
+
+<button class="btn-details">
+📋 Más detalles
+</button>
+
+<button class="btn-buy">
+⚡ Comprar ahora
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section style="
+background:white;
+margin:20px;
+padding:30px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+">
+
+<h2 style="
+margin-bottom:15px;
+color:#0f172a;
+">
+📱 ¿Por qué comprar en ZamboTech?
+</h2>
+
+<p style="
+max-width:700px;
+margin:auto;
+line-height:1.8;
+color:#64748b;
+">
+
+En ZamboTech trabajamos para ofrecer los mejores equipos móviles del mercado.
+Encuentra celulares Samsung, Apple, Xiaomi, Infinix, Realme y Tecno con excelentes precios,
+garantía y atención personalizada.
+
+</p>
+
+</section>
+
+<footer>
+
+<h3>ZamboTech</h3>
+
+<p style="margin-top:10px;">
+Tecnología móvil para todos
+</p>
+
+<p style="margin-top:10px;">
+📱 Samsung • Apple • Xiaomi • Infinix • Realme • Tecno
+</p>
+
+<p style="margin-top:15px;color:#94a3b8;">
+© 2026 ZamboTech | Proyecto desarrollado por Yorkem
+</p>
+
+</footer>
+
+</body>
+</html>
